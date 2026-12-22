@@ -2,7 +2,7 @@
 
 **`Estudante de Ciência da Computação | Desenvolvedor Web`**
 
-Olá! Sou o Caio, estudante do 3º semestre de Ciência da Computação na UNIFOR e da Formação Full Stack Developer na Digital College. Trabalho como desenvolvedor web freelancer, criando sites e landing pages para empresas, e criei o Satisfeito, uma plataforma de pesquisa de satisfação que já está no mercado. Estou em busca de um estágio em TI.
+Olá! Sou o Caio, estudante do 4º semestre de Ciência da Computação na UNIFOR e da Formação Full Stack Developer na Digital College. Trabalho como desenvolvedor web freelancer, criando sites e landing pages para empresas, e criei o Satisfeito, uma plataforma de pesquisa de satisfação que já está no mercado. Estou em busca de um estágio em TI.
 
 <p align="left">
   <a href="mailto:caioportela.dev@gmail.com" style="text-decoration: none !important;">
